@@ -60,7 +60,8 @@ a{color:inherit;text-decoration:none} img{display:block;max-width:100%}
 .docinhos-tier strong{font-size:1.05rem;color:var(--wine)}
 .docinhos-tier-price{font-weight:900;color:#de2f24;font-size:1.05rem}
 .docinhos-note{margin:0 0 16px;padding:12px 15px;background:linear-gradient(90deg,#fae7dd,#fff5ef);border:1px solid #efc5b6;border-radius:15px;color:var(--ink);font-size:.9rem;font-weight:700;line-height:1.35}
-.docinhos-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.docinhos-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.docinhos-cards .card img{object-fit:contain;background:#f8ede3}
 .docinhos-gourmet-cover{width:100%;aspect-ratio:1.18/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:18px;text-align:center;background:linear-gradient(135deg,#6e281d 0%,#9e3a2b 100%);color:#fffaf4}
 .docinhos-gourmet-cover span{font-size:2rem;line-height:1}
 .docinhos-gourmet-cover strong{font-family:Pacifico,'Brush Script MT',cursive;font-weight:400;font-size:1.65rem;line-height:1.15}
@@ -466,9 +467,37 @@ a{color:inherit;text-decoration:none} img{display:block;max-width:100%}
 </div>
 <p class="docinhos-note">Preços por unidade · vendidos por cento (100) ou meio cento (50) — monte meio a meio com 2 sabores.</p>
 <div class="docinhos-cards">
-<article class="card"><img alt="Docinho Beijinho" src="imagens/docinho-beijinho.jpeg"/><div class="card-body"><span class="docinhos-badge">Tradicional</span><h3>Beijinho</h3><p>Docinho tradicional de coco cremoso, enrolado com carinho.</p><div class="price">R$ 1,65 / unidade</div><a class="btn btn-primary" href="https://wa.me/5511973509163?text=Oi%20Rosi!%20Quero%20encomendar%20Docinhos%20de%20Beijinho%20(Tradicional%20-%20R%24%201%2C65%2Fun)." rel="noopener" target="_blank">◉ Pedir agora</a></div></article>
-<article class="card"><img alt="Docinho Brigadeiro" src="imagens/docinho-brigadeiro.jpeg"/><div class="card-body"><span class="docinhos-badge">Tradicional</span><h3>Brigadeiro</h3><p>Docinho tradicional de chocolate cremoso com granulado.</p><div class="price">R$ 1,65 / unidade</div><a class="btn btn-primary" href="https://wa.me/5511973509163?text=Oi%20Rosi!%20Quero%20encomendar%20Docinhos%20de%20Brigadeiro%20(Tradicional%20-%20R%24%201%2C65%2Fun)." rel="noopener" target="_blank">◉ Pedir agora</a></div></article>
-<article class="card"><div class="docinhos-gourmet-cover"><span>✦</span><strong>Linha Gourmet</strong><small>Sabores especiais preparados sob encomenda</small></div><div class="card-body"><span class="docinhos-badge gourmet">Gourmet</span><h3>Docinhos Gourmet</h3><p>Consulte os sabores disponíveis pelo WhatsApp.</p><div class="price">R$ 1,95 / unidade</div><a class="btn btn-primary" href="https://wa.me/5511973509163?text=Oi%20Rosi!%20Quero%20consultar%20os%20sabores%20de%20Docinhos%20Gourmet%20(R%24%201%2C95%2Fun)." rel="noopener" target="_blank">◉ Consultar sabores</a></div></article>
+<article class="card">
+<div aria-label="Carrossel de fotos dos Docinhos Tradicionais" class="simple-carousel" data-cake-carousel="docinhos-tradicionais">
+<div class="simple-track">
+<div class="simple-slide is-active"><img alt="Brigadeiro Tradicional - Bolos da Rosi" src="imagens/docinho-brigadeiro.jpeg"/></div>
+<div class="simple-slide"><img alt="Beijinho Tradicional - Bolos da Rosi" src="imagens/docinho-beijinho.jpeg"/></div>
+</div>
+<button aria-label="Foto anterior" class="carousel-arrow prev" type="button">‹</button>
+<button aria-label="Próxima foto" class="carousel-arrow next" type="button">›</button>
+<div aria-label="Selecionar foto" class="carousel-dots" role="tablist">
+<button aria-label="Brigadeiro Tradicional" aria-selected="true" class="carousel-dot is-active" role="tab" type="button"></button>
+<button aria-label="Beijinho Tradicional" aria-selected="false" class="carousel-dot" role="tab" type="button"></button>
+</div>
+</div>
+<div class="card-body"><span class="docinhos-badge">Tradicional</span><h3>Docinhos Tradicionais</h3><p>Brigadeiro e Beijinho preparados com todo carinho. Consulte disponibilidade pelo WhatsApp.</p><div class="price">R$ 1,65 / unidade</div><a class="btn btn-primary" href="https://wa.me/5511973509163?text=Oi%20Rosi!%20Quero%20encomendar%20Docinhos%20Tradicionais%20(Brigadeiro%20e%20Beijinho%20-%20R%24%201%2C65%2Fun)." rel="noopener" target="_blank">◉ Pedir agora</a></div>
+</article>
+<article class="card">
+<div aria-label="Carrossel de fotos dos Docinhos Gourmet" class="simple-carousel" data-cake-carousel="docinhos-gourmet">
+<div class="simple-track">
+<div class="simple-slide is-active"><img alt="Brigadeiro - Bolos da Rosi" src="imagens/docinho-brigadeiro-gourmet.jpg"/></div>
+<div class="simple-slide"><img alt="Surpresa de Uva Gourmet - Bolos da Rosi" src="imagens/docinho-surpresa-de-uva.jpg"/></div>
+<div class="simple-slide"><img alt="Beijinho - Bolos da Rosi" src="imagens/docinho-beijinho.jpeg"/></div>
+</div>
+<button aria-label="Foto anterior" class="carousel-arrow prev" type="button">‹</button>
+<button aria-label="Próxima foto" class="carousel-arrow next" type="button">›</button>
+<div aria-label="Selecionar foto" class="carousel-dots" role="tablist">
+<button aria-label="Brigadeiro" aria-selected="true" class="carousel-dot is-active" role="tab" type="button"></button>
+<button aria-label="Surpresa de Uva Gourmet" aria-selected="false" class="carousel-dot" role="tab" type="button"></button>
+<button aria-label="Beijinho" aria-selected="false" class="carousel-dot" role="tab" type="button"></button>
+</div>
+</div>
+<div class="card-body"><span class="docinhos-badge gourmet">Gourmet</span><h3>Docinhos Gourmet</h3><p>Brigadeiro, Surpresa de Uva e Beijinho. Consulte outros sabores disponíveis pelo WhatsApp.</p><div class="price">R$ 1,95 / unidade</div><a class="btn btn-primary" href="https://wa.me/5511973509163?text=Oi%20Rosi!%20Quero%20consultar%20os%20sabores%20de%20Docinhos%20Gourmet%20(R%24%201%2C95%2Fun)." rel="noopener" target="_blank">◉ Consultar sabores</a></div></article>
 </div>
 </div></section>
 <section class="section" id="sobre"><div class="container"><div class="info"><div class="info-grid">
